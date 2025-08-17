@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#1A4061"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- CARD COM DATA E HORA -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#B0BEC5"
+        android:layout_marginRight="7dp"
+        android:layout_marginLeft="7dp"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_marginBottom="24dp">
+
+        <!-- Linha Data -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Data:"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginRight="8dp"/>
+
+            <EditText
+                android:id="@+id/etData"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="__/__/____"
+                android:textSize="20sp"
+                android:textColor="#000000"
+                android:textColorHint="#000000"
+                android:padding="8dp"
+                android:inputType="date"
+                android:background="@android:color/transparent"/>
+        </LinearLayout>
+
+        <!-- Linha Hora -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hora:"
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:layout_marginRight="8dp"/>
+
+            <EditText
+                android:id="@+id/etHora"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="__:__"
+                android:textSize="30sp"
+                android:textColorHint="#000000"
+                android:textColor="#000000"
+                android:padding="8dp"
+                android:inputType="time"
+                android:background="@android:color/transparent"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- BOTÃO CONFIRMAR -->
+    <Button
+        android:id="@+id/btnAgendar"
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:layout_marginLeft="32dp"
+        android:layout_marginTop="480dp"
+        android:layout_marginRight="32dp"
+        android:layout_marginBottom="4dp"
+        android:backgroundTint="#B0BEC5"
+        android:text="Confirmar Agendamento"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        app:cornerRadius="0dp" />
+
+</LinearLayout>
