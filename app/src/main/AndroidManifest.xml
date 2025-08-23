@@ -24,25 +24,12 @@
         <activity
             android:name=".corretor"
             android:exported="false" />
-        <activity
-            android:name=".gerenciar"
-            android:exported="false" />
-        <activity
-            android:name=".cadastrar"
-            android:exported="false" />
-        <activity
-            android:name=".telacorretor"
-            android:exported="false"
-            android:theme="@style/Theme.Imobiliaria" />
-        <activity
-            android:name=".minhaagenda"
-            android:exported="false" />
+
+
         <activity
             android:name=".agendarvisita"
             android:exported="false" />
-        <activity
-            android:name=".logincorretor"
-            android:exported="false" />
+
         <activity
             android:name=".cadastro"
             android:exported="false" />
