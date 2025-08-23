@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A4061"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="#000000"
+        android:gravity="end"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/imgMenu"
+            android:layout_width="40dp"
+            android:layout_height="50dp"
+            android:layout_gravity="start"
+            android:layout_margin="20dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginEnd="70dp"
+            android:onClick="cadastro"
+            android:src="@drawable/pontos" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:background="@android:color/transparent"
+            android:onClick="login"
+            android:layout_marginStart="120dp"
+
+            android:text="@string/login"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnCadastro"
+            android:layout_width="110dp"
+            android:layout_height="50dp"
+            android:background="@android:color/transparent"
+            android:onClick="cadastro"
+            android:text="@string/cadastro"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- CONTEÚDO COM SCROLL -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- CARDVIEW -->
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardImovel"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_marginBottom="16dp"
+                app:cardElevation="4dp"
+                app:cardCornerRadius="0dp"
+                app:cardUseCompatPadding="true">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"
+                    android:background="#B0BEC5">
+
+                    <ImageView
+                        android:id="@+id/imgImovel"
+                        android:layout_width="153dp"
+                        android:layout_height="128dp"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/casa" />
+
+                    <TextView
+                        android:id="@+id/txtTitulo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentTop="true"
+                        android:layout_marginStart="8dp"
+                        android:layout_toEndOf="@id/imgImovel"
+                        android:text="@string/extitulo"
+                        android:textColor="#000000"
+                        android:textSize="22sp"
+                        />
+
+                    <TextView
+                        android:id="@+id/txtPreco"
+                        android:layout_width="141dp"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginStart="81dp"
+                        android:layout_marginBottom="1dp"
+                        android:layout_toEndOf="@id/imgImovel"
+                        android:text="@string/expreco"
+                        android:textColor="#000000"
+                        android:textSize="18sp"
+                         />
+
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

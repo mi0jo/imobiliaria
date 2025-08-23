@@ -39,7 +39,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Usuário:"
+                    android:text="@string/usuario"
                     android:textColor="#000000"
                     android:textSize="20sp"
                     android:layout_marginRight="8dp"/>
@@ -64,7 +64,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Senha:"
+                    android:text="@string/senha"
 
                     android:textColor="#000000"
                     android:textSize="20sp"
@@ -80,12 +80,6 @@
                     android:text="" />
             </LinearLayout>
 
-
-
-
-
-
-
         </LinearLayout>
 
         <TextView
@@ -94,7 +88,7 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp"
             android:onClick="ircadastro"
-            android:text="Não é cadastrado? Clique aqui"
+            android:text="@string/napcadastrado"
             android:textColor="#FFFFFF"
             android:textSize="25sp" />
 
@@ -108,7 +102,7 @@
             android:layout_marginRight="32dp"
             android:layout_marginBottom="4dp"
             android:backgroundTint="#B0BEC5"
-            android:text="Entrar"
+            android:text="@string/entrar"
             android:textColor="#000000"
             android:textSize="30sp"
             app:cornerRadius="0dp" />

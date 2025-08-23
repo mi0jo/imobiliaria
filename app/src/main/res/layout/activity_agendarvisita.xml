@@ -31,7 +31,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Data:"
+                android:text="@string/datadois"
                 android:textColor="#000000"
                 android:textSize="20sp"
                 android:layout_marginRight="8dp"/>
@@ -60,7 +60,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Hora:"
+                android:text="@string/Horadois"
                 android:textColor="#000000"
                 android:textSize="20sp"
                 android:layout_marginRight="8dp"/>
@@ -91,7 +91,7 @@
         android:layout_marginRight="32dp"
         android:layout_marginBottom="4dp"
         android:backgroundTint="#B0BEC5"
-        android:text="Confirmar Agendamento"
+        android:text="@string/confirmar"
         android:textColor="#000000"
         android:textSize="20sp"
         app:cornerRadius="0dp" />

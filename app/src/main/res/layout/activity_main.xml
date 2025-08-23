@@ -22,7 +22,7 @@
             android:layout_height="50dp"
             android:background="@android:color/transparent"
             android:onClick="login"
-            android:text="Login"
+            android:text="@string/login"
             android:textColor="#FFFFFF" />
 
         <Button
@@ -31,7 +31,7 @@
             android:layout_height="50dp"
             android:background="@android:color/transparent"
             android:onClick="cadastro"
-            android:text="Cadastro"
+            android:text="@string/cadastro"
             android:textColor="#FFFFFF" />
     </LinearLayout>
 
@@ -76,7 +76,7 @@
                         android:layout_alignParentTop="true"
                         android:layout_marginStart="8dp"
                         android:layout_toEndOf="@id/imgImovel"
-                        android:text="Exemplo Título"
+                        android:text="@string/casa"
                         android:textColor="#000000"
                         android:textSize="22sp"
                          />
@@ -89,10 +89,10 @@
                         android:layout_marginStart="81dp"
                         android:layout_marginBottom="1dp"
                         android:layout_toEndOf="@id/imgImovel"
-                        android:text="Exemplo Preço"
+                        android:text="@string/precoreal"
                         android:textColor="#000000"
                         android:textSize="18sp"
-                        android:textStyle="italic" />
+                       />
 
                 </RelativeLayout>
             </androidx.cardview.widget.CardView>
